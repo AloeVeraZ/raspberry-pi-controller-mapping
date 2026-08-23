@@ -4,7 +4,10 @@
 
 ### Xbox and SCUF input visualization with joystick driven servo control
 
-<img alt="Platform: Raspberry Pi" src="https://img.shields.io/badge/platform-Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white&labelColor=8E1334"> <img alt="Language: Python" src="https://img.shields.io/badge/language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=255986"> <img alt="Input: Xbox and SCUF" src="https://img.shields.io/badge/input-Xbox_%2F_SCUF-107C10?style=for-the-badge&labelColor=0B5A0B"> <img alt="Output: GPIO 17 servo" src="https://img.shields.io/badge/output-GPIO_17_servo-F59E0B?style=for-the-badge&labelColor=B45309">
+[![Platform](https://img.shields.io/badge/Platform-Raspberry_Pi-c51a4a?style=flat-square&logo=raspberrypi&logoColor=white)](https://www.raspberrypi.com/)
+[![Language](https://img.shields.io/badge/Language-Python-3776ab?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Input](https://img.shields.io/badge/Input-Xbox_%2F_SCUF-111111?style=flat-square)](#controller-map)
+[![Output](https://img.shields.io/badge/Output-GPIO_17_Servo-f59e0b?style=flat-square)](#servo-behavior)
 
 Two Python prototypes for inspecting a game controller and mapping the left stick heading to a positional servo on a Raspberry Pi.
 
@@ -17,7 +20,7 @@ Two Python prototypes for inspecting a game controller and mapping the left stic
 
 ## Overview
 
-This repository contains a visual controller diagnostic and a Raspberry Pi servo experiment. The visualizer displays live axes, buttons, triggers, and D pad input. The servo script reads both left stick axes, converts the full joystick heading to a 0 to 180 degree servo command, and drives a servo from GPIO 17 through `pigpio`.
+This repo has two small tests: a live controller visualizer and a Raspberry Pi servo demo. The servo version turns the left-stick direction into a 0–180° command on GPIO 17 through `pigpio`.
 
 ## Project files
 
